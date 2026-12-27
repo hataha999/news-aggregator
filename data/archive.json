@@ -1,5 +1,20 @@
 [
   {
+    "id": "5c9f01dcd6143325f3cceb01ab434b0f",
+    "title": "1968年のアポロ8号の写真に写る中国の核実験の閃光をAnthropicのOpus 5.6で検出することに成功、軌道上から撮影された同種の画像として唯一のもの",
+    "link": "https://gigazine.net/news/20261227-apollo-8-nuclear-test/",
+    "summary": "アポロ8号はアメリカのアポロ計画における2度目の有人宇宙飛行で、1968年12月21日に発射され、地球周回軌道を離れて月を周回して再び安全に地球に戻ってきた初の宇宙船です。そんなアポロ8号が月から帰還する際に撮影した地球の写真をAIで分析した結果、中国で行われている核実験の閃光(せんこう)が写り込んでいたことが判明しました。続きを読む...",
+    "published": "2026-12-27T22:10:00+09:00",
+    "source": "Gigazine",
+    "lang": "ja",
+    "_score": 1,
+    "ai_summary": "アポロ8号はアメリカのアポロ計画における2度目の有人宇宙飛行で、1968年12月21日に発射され、地球周回軌道を離れて月を周回して再び安全に地球に戻ってきた初の宇宙船です。そんなアポロ8号が月から帰還する際に撮影した地球の写真をAIで分析した結果、中国で行われている核実験の閃光(せんこう)が写り込んでいたことが判明しました。続きを読む...",
+    "category_key": "ai",
+    "category_name": "AI",
+    "category_emoji": "🤖",
+    "category_priority": 2
+  },
+  {
     "id": "980d0375eec8421e65c2d63c7f42fe7f",
     "title": "AIが作る口コミを判定可能? 検証",
     "link": "https://news.yahoo.co.jp/pickup/6607832?source=rss",
@@ -2982,21 +2997,6 @@
     "category_key": "ai",
     "category_name": "AI",
     "category_emoji": "🤖",
-    "category_priority": 2
-  },
-  {
-    "id": "2d53219de07a35d07006d99cb6a4c492",
-    "title": "「ウマ娘」不正アクセス対策で引き継ぎ用パスワードとシリアルコードを無効化 23日にサービス再開目指す",
-    "link": "https://ascii.jp/elem/000/004/462/4462739/?rss",
-    "summary": "緊急メンテナンスが続いている「ウマ娘 プリティーダービー」について、Cygamesは12月21日、引き続き23日のサービス再開を目指していると発表した。",
-    "published": "2026-12-21T13:15:00+09:00",
-    "source": "ASCII.jp",
-    "lang": "ja",
-    "_score": 1,
-    "ai_summary": "緊急メンテナンスが続いている「ウマ娘 プリティーダービー」について、Cygamesは12月21日、引き続き23日のサービス再開を目指していると発表した。",
-    "category_key": "security",
-    "category_name": "セキュリティ",
-    "category_emoji": "🔒",
     "category_priority": 2
   }
 ]
